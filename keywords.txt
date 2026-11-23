@@ -1,0 +1,42 @@
+#######################################
+# Syntax Coloring Map for Formigo-RTC_DS3231_Basic
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+Rtc3231 KEYWORD1
+DateTimeStore   KEYWORD1
+ResponseStatus  KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+SetTime KEYWORD2
+Reset   KEYWORD2
+Now KEYWORD2
+NowIso  KEYWORD2
+GetTemperature  KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+isoDateSize LITERAL1
+isoTimeSize LITERAL1
+isoDateTimeSize LITERAL1
+
+TRANSMISSION_SUCCESS    LITERAL1
+TRANSMISSION_DATA_TOO_LONG  LITERAL1
+TRANSMISSION_NACK_ADDRESS   LITERAL1
+TRANSMISSION_NACK_DATA  LITERAL1
+TRANSMISSION_OTHER  LITERAL1
+TRANSMISSION_TIMEOUT    LITERAL1
+TRANSMISSION_OTHER_ERRORS   LITERAL1
+REQUEST_RESPONSE_NOT_MATCH_REQUEST_BYTES    LITERAL1
+REQUEST_SUCCESS LITERAL1
+REQUEST_FAIL    LITERAL1
+OPERATION_SUCCESS   LITERAL1
+OPERATION_INCORRECT_SIZE    LITERAL1
